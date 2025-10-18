@@ -1,0 +1,8 @@
+openai
+yfinance
+pandas
+requests
+matplotlib
+vaderSentiment
+flask
+statsmodels
